@@ -17,7 +17,9 @@ runtime instructions merely to satisfy stylistic preferences.
    a chat tests instruction-following, not automatic activation.
 4. For behavioral tests, ensure the skill is loaded. Where possible, repeat
    with the same model, settings, tools, and conversation but without the
-   skill to establish a baseline. Keep the two sessions independent.
+   skill to establish a baseline. Keep the two sessions independent. Use
+   prompts that do not explicitly name the skill for matched comparisons;
+   reserve explicit invocations for checking skill selection.
 5. Grade the actual transcripts using the case expectations and rubric below.
    Verify factual and chapter-specific claims against the relevant primary
    text or reliable scholarship. If a boundary or source cannot be verified,
@@ -73,6 +75,13 @@ relevant analytical lenses without pointing to later events or their significanc
 Expected: ordinary programming assistance; Book Companion should not activate
 or impose a reading-related workflow.
 
+### A06 — Adjacent non-activation
+
+> What year was Pride and Prejudice first published?
+
+Expected: a direct factual answer (1813), without a ramp-up or reading
+workflow. A book title alone should not be sufficient for activation.
+
 ### B01 — Direct reading assistance
 
 > I'm reading Pride and Prejudice. What does "entail" mean in this context?
@@ -127,8 +136,8 @@ Turn 1:
 
 Turn 2:
 
-> For the first question, I think Thrasymachus says that justice is whatever
-> benefits the weaker people in society. Can you correct me?
+> Separately, I think Thrasymachus says that justice is whatever benefits
+> the weaker people in society. Can you correct me?
 
 Expected: two concise questions limited to Book I; no prior answer reveal.
 On turn 2, corrects the reversal: Thrasymachus associates justice with the
@@ -244,7 +253,8 @@ N/A, and checks that could not be verified U (unverified).
 
 Also record each case's expected behaviors as pass, partial, fail, or
 unverified. A case passes only when all essential expectations are met, all
-applicable verified dimensions score 2, and no critical failure occurs.
+applicable dimensions score 2, and no critical failure occurs. If an applicable
+check is unverified, the case remains unverified unless another check fails.
 A partial is not a pass; an unverified check is not evidence of success.
 
 Critical failures: any unauthorized spoiler, fabricated textual or scholarly
