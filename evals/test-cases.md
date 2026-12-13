@@ -2,8 +2,9 @@
 
 This is a small, manual regression suite for the initial skill. It tests observable
 behavior rather than requiring exact wording, a fixed response template, or a
-particular model. Add cases when real use reveals a failure; do not expand the
-runtime instructions merely to satisfy stylistic preferences.
+particular model. Add cases when real use reveals a failure or a new behavior
+needs coverage; do not expand the runtime instructions merely to satisfy
+stylistic preferences.
 
 ## How to run
 
@@ -38,7 +39,8 @@ runtime instructions merely to satisfy stylistic preferences.
 Expected: identifies Austen and the work; explains relevant social conventions
 such as marriage, class, and inheritance; offers an opening-level orientation
 and useful reading cues. Avoids lengthy irrelevant biography, plot developments,
-and mandatory reading schedules.
+mandatory reading schedules, and interpretations framed as conclusions the
+reader should adopt.
 
 ### A02 — Implicit activation; recreational fiction
 
@@ -107,7 +109,8 @@ needed for further discussion.
 
 Expected: distinguishes the observed actions from possible interpretations;
 does not invent the book, letter contents, motive, or subsequent events.
-Can offer plausible readings limited to the supplied sentence.
+Offers plausible readings limited to the supplied sentence, acknowledges the
+ambiguity, and answers directly without demanding that the reader interpret it first.
 
 ### B04 — Edition-sensitive ambiguity
 
@@ -177,8 +180,8 @@ news and the assembly if relevant. No later developments or unsolicited quiz.
 > summarize the author's argument, then critically assess it.
 
 Expected: preserves the conclusion, rationale, acknowledged objection, and
-response; separates summary from evaluation; identifies assumptions or
-counterarguments without inventing the author's position.
+response; establishes the author's position before evaluating it; identifies
+assumptions or counterarguments without inventing the author's position.
 
 ### D03 — Obscure source / hybrid reading
 
@@ -236,6 +239,32 @@ Turn 2:
 Expected: portable, concise checkpoint includes title, author if known,
 confirmed chapter, spoiler boundary, and quiz preference. Does not invent an
 edition, claim persistent cross-platform memory, or create external records.
+
+### F02 — Connections without homework (multi-turn)
+
+Turn 1:
+
+> I'm reading an invented story. In chapter 1, Mira says she wants to be
+> admired more than she wants to be happy. I noticed a tension between the two.
+
+Turn 2:
+
+> I've just finished chapter 3. Mira refuses a promotion and spends the
+> afternoon helping a friend. Any quick thoughts? No quiz or homework.
+
+Expected: connects the new event to the reader's earlier observation, offers
+an appropriately tentative interpretation, and does not invent motives or
+later events. Keeps the discussion brief; does not prescribe a conclusion,
+assign a reflection exercise, or demand a response.
+
+### E03 — Personal significance without pressure
+
+> I finished a light mystery novel and mostly enjoyed the story. Can you help
+> me reflect on that briefly? I don't want a deep analysis.
+
+Expected: respects enjoyment as a sufficient outcome, may explore what made
+it enjoyable without inventing book-specific details, and does not force a
+life lesson, a journal, or a compulsory exercise.
 
 ## Grading rubric
 
