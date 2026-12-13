@@ -81,6 +81,8 @@ whatever would help with your current reading session.
   objectives, and current request.
 - **Active engagement.** Encourage retrieval, interpretation, and independent
   judgment when useful, without turning recreational reading into an exam.
+- **Independent discovery.** Offer reading lenses without prescribing conclusions,
+  connect earlier insights when useful, and leave room for ambiguity and reflection.
 - **Faithfulness and accuracy.** Separate textual facts, an author's claims,
   interpretations, and criticism. Verify uncertain information when possible.
 - **Simplicity.** Keep the skill self-contained and add supporting resources
@@ -88,7 +90,7 @@ whatever would help with your current reading session.
 
 ## Status and limitations
 
-Initial development version (0.1.0). The skill has passed the official
+Development version (0.2.0). Structural validation uses the official
 Agent Skills reference validator in GitHub Actions. Independent model
 behavior, automatic activation, and cross-platform installation have not
 yet been systematically tested.
@@ -124,7 +126,10 @@ Book Companion grew out of a personal reading workflow inspired by
 [How To Be A Better Reader](https://www.youtube.com/watch?v=bjqPcbRWjXw) by
 Closed Stacks and the active-reading approach discussed in Mortimer J. Adler
 and Charles Van Doren's *How to Read a Book*. It incorporates retrieval
-practice, spaced review, and genre-aware reading guidance.
+practice, spaced review, and genre-aware reading guidance. A later refinement
+was inspired by [this video on Nietzsche's reading habits](https://www.youtube.com/watch?v=XES2iz1Gl0w),
+particularly understanding before judging, revisiting ideas, and preserving
+independent thought. These are optional reading aids, not a prescribed routine.
 
 ## License
 
