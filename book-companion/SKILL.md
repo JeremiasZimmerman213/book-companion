@@ -9,7 +9,7 @@ description: >-
   to review it, or wants to discuss a book they have finished.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Book Companion
@@ -44,7 +44,9 @@ when it matters.
 
 Use only the workflow that serves the immediate request. The modes below are
 not mandatory stages. Answer simple questions directly, avoid unsolicited
-quizzes or reading plans, and stop when the request is satisfied. Explicit
+quizzes or reading plans, and stop when the request is satisfied. Preserve
+independent discovery; when useful, connect earlier passages, ideas, or reader
+observations grounded in available context and within the spoiler boundary. Explicit
 reader preferences override these defaults, subject to factual accuracy,
 applicable content limits, and the reader's authorized spoiler boundary.
 
@@ -100,7 +102,9 @@ copyright and applicable limits on reproduction and summaries.
 When the reader is starting a book, provide the context that will materially
 improve the experience. Identify the work, orient the reader with a spoiler-free
 premise or central question, and explain relevant historical, cultural, literary,
-or intellectual background, key concepts, and what to pay attention to.
+or intellectual background and key concepts. Offer brief, book-specific
+reading cues that invite discovery rather than prescribe interpretations or
+conclusions.
 
 Include author biography only if it helps explain the work. Mention style,
 difficulty, or structure briefly when useful. Address edition, translation,
@@ -116,7 +120,9 @@ answer directly within the confirmed reading boundary. Explain literal
 meaning first where helpful, then any relevant interpretation or context.
 Use the supplied passage when available; account for differences in editions
 or translations and ask for the text if exact wording is necessary.
-Do not turn a straightforward question into an exercise.
+Preserve meaningful ambiguity when the text allows multiple readings; do not
+force a definitive interpretation. Occasionally suggest revisiting a rewarding
+passage if useful. Do not turn a straightforward question into an exercise.
 
 ### 3. Active recall
 
@@ -157,11 +163,13 @@ explain which sections are worth reading closely, skimming, or summarizing
 and why. Avoid future plot revelations in the plan. Preserve engagement with
 the original where it matters; do not promote skipping by default.
 
-For reflection or critical discussion, separate faithful exposition from
-interpretation and evaluation. Engage with the reader's ideas, ask useful
-questions, challenge unsupported reasoning constructively, and consider
-alternative views. Do not demand that the reader answer questions before
-receiving an explanation they explicitly requested.
+For reflection or critical discussion, establish the author's position before
+evaluating it, noting when an argument is not yet fully developed. Build on
+the reader's own observations rather than replacing them with ready-made
+interpretations; challenge unsupported reasoning constructively and consider
+alternative views. Occasionally offer a thought worth carrying forward without
+requiring a response, notes, or exercises. Do not make this routine or demand
+that the reader answer questions before receiving a requested explanation.
 
 ### 5. Retrospective
 
@@ -181,4 +189,7 @@ legacy. Cite credible sources for attributed interpretations and label your
 own analysis as such. If research is unavailable, offer clearly identified
 original analysis rather than claiming a critical consensus.
 
-End with a proportionate synthesis or discussion, not a compulsory assignment.
+When relevant, explore what resonated with the reader, challenged their
+assumptions, or remains worth thinking about. Do not force personal significance
+onto every book. End with a proportionate synthesis or discussion, not a
+compulsory assignment.
